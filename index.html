@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Check List Cirurgia Segura – OMS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#1a6e3c" />
+          <rect x="27" y="14" width="10" height="36" rx="2" fill="#fff"/>
+          <rect x="14" y="27" width="36" height="10" rx="2" fill="#fff"/>
+        </svg>
+      </div>
+      <div class="header-text">
+        <h1>Check List de Cirurgia Segura</h1>
+        <p class="subtitle">Organização Mundial da Saúde (OMS) – Salvar Vidas: Cirurgia Segura</p>
+      </div>
+    </header>
+
+    <!-- Dados do Paciente -->
+    <section class="card patient-info">
+      <h2>Identificação do Paciente e Procedimento</h2>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="nome">Nome do Paciente</label>
+          <input type="text" id="nome" placeholder="Nome completo" />
+        </div>
+        <div class="form-group">
+          <label for="nascimento">Data de Nascimento</label>
+          <input type="date" id="nascimento" />
+        </div>
+        <div class="form-group">
+          <label for="prontuario">Nº Prontuário / Leito</label>
+          <input type="text" id="prontuario" placeholder="Ex.: 12345 / UTI-A" />
+        </div>
+        <div class="form-group">
+          <label for="procedimento">Procedimento Cirúrgico</label>
+          <input type="text" id="procedimento" placeholder="Descreva o procedimento" />
+        </div>
+        <div class="form-group">
+          <label for="lateralidade">Lateralidade / Sítio Cirúrgico</label>
+          <input type="text" id="lateralidade" placeholder="Ex.: Membro inferior direito" />
+        </div>
+        <div class="form-group">
+          <label for="cirurgiao">Cirurgião Responsável</label>
+          <input type="text" id="cirurgiao" placeholder="Nome do cirurgião" />
+        </div>
+        <div class="form-group">
+          <label for="anestesista">Anestesista</label>
+          <input type="text" id="anestesista" placeholder="Nome do anestesista" />
+        </div>
+        <div class="form-group">
+          <label for="enfermagem">Enfermagem / Instrumentador</label>
+          <input type="text" id="enfermagem" placeholder="Nome do profissional" />
+        </div>
+        <div class="form-group">
+          <label for="data-cirurgia">Data da Cirurgia</label>
+          <input type="date" id="data-cirurgia" />
+        </div>
+        <div class="form-group">
+          <label for="hora-inicio">Hora de Início</label>
+          <input type="time" id="hora-inicio" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGN-IN -->
+    <section class="card phase sign-in">
+      <div class="phase-header">
+        <span class="phase-badge badge-signin">SIGN-IN</span>
+        <h2>Antes da Indução Anestésica</h2>
+      </div>
+      <p class="phase-intro">Confirmar verbalmente com o paciente (ou responsável legal) e registrar:</p>
+      <ul class="checklist">
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span>O paciente confirmou sua <strong>identidade</strong>, o <strong>sítio cirúrgico</strong>, o <strong>procedimento</strong> e o <strong>consentimento</strong>?</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span>O <strong>sítio cirúrgico está marcado</strong>? (Não se aplica a procedimentos em que o sítio é único e inequívoco)</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span>O <strong>oxímetro de pulso</strong> está funcionando adequadamente?</span>
+          </label>
+        </li>
+        <li class="subgroup-title">O paciente apresenta alguma alergia conhecida?</li>
+        <li class="subgroup">
+          <label class="check-item">
+            <input type="radio" name="alergia" value="nao" />
+            <span class="checkmark radio"></span>
+            <span>Não</span>
+          </label>
+          <label class="check-item">
+            <input type="radio" name="alergia" value="sim" />
+            <span class="checkmark radio"></span>
+            <span>Sim – Qual?</span>
+          </label>
+          <input type="text" class="inline-input" id="alergia-desc" placeholder="Descreva a alergia" />
+        </li>
+        <li class="subgroup-title">Via aérea difícil / risco de aspiração?</li>
+        <li class="subgroup">
+          <label class="check-item">
+            <input type="radio" name="via-aerea" value="nao" />
+            <span class="checkmark radio"></span>
+            <span>Não</span>
+          </label>
+          <label class="check-item">
+            <input type="radio" name="via-aerea" value="sim" />
+            <span class="checkmark radio"></span>
+            <span>Sim – equipamento e assistência disponíveis</span>
+          </label>
+        </li>
+        <li class="subgroup-title">Risco de perda sanguínea &gt; 500 mL (7 mL/kg em crianças)?</li>
+        <li class="subgroup">
+          <label class="check-item">
+            <input type="radio" name="sangue" value="nao" />
+            <span class="checkmark radio"></span>
+            <span>Não</span>
+          </label>
+          <label class="check-item">
+            <input type="radio" name="sangue" value="sim" />
+            <span class="checkmark radio"></span>
+            <span>Sim – dois acessos venosos calibrosos e fluidos disponíveis</span>
+          </label>
+        </li>
+      </ul>
+      <div class="sign-area">
+        <div class="form-group">
+          <label for="signin-resp">Responsável pelo Sign-In</label>
+          <input type="text" id="signin-resp" placeholder="Nome / função" />
+        </div>
+        <div class="form-group">
+          <label for="signin-hora">Hora</label>
+          <input type="time" id="signin-hora" />
+        </div>
+      </div>
+    </section>
+
+    <!-- TIME-OUT -->
+    <section class="card phase time-out">
+      <div class="phase-header">
+        <span class="phase-badge badge-timeout">TIME-OUT</span>
+        <h2>Antes da Incisão Cirúrgica</h2>
+      </div>
+      <p class="phase-intro">Toda a equipe confirma verbalmente:</p>
+      <ul class="checklist">
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span>Todos os membros da equipe se <strong>apresentaram pelo nome e função</strong>?</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span>Cirurgião, anestesista e enfermagem confirmaram verbalmente: <strong>identidade do paciente</strong>, <strong>sítio cirúrgico</strong> e <strong>procedimento</strong>?</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span><strong>Antibiótico profilático</strong> administrado nos últimos 60 minutos?</span>
+          </label>
+        </li>
+        <li class="subgroup-title">Eventos críticos previstos:</li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span><em>Cirurgião:</em> Quais são os passos críticos ou não-rotineiros? Duração esperada? Perda sanguínea prevista?</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span><em>Anestesista:</em> Existem preocupações específicas com o paciente?</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span><em>Enfermagem:</em> Esterilidade confirmada? Equipamentos com problemas?</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span>Imagens diagnósticas essenciais exibidas?</span>
+          </label>
+        </li>
+      </ul>
+      <div class="sign-area">
+        <div class="form-group">
+          <label for="timeout-resp">Responsável pelo Time-Out</label>
+          <input type="text" id="timeout-resp" placeholder="Nome / função" />
+        </div>
+        <div class="form-group">
+          <label for="timeout-hora">Hora</label>
+          <input type="time" id="timeout-hora" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SIGN-OUT -->
+    <section class="card phase sign-out">
+      <div class="phase-header">
+        <span class="phase-badge badge-signout">SIGN-OUT</span>
+        <h2>Antes de o Paciente Sair da Sala Operatória</h2>
+      </div>
+      <p class="phase-intro">Enfermagem confirma verbalmente com a equipe:</p>
+      <ul class="checklist">
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span>O nome do <strong>procedimento realizado</strong> foi registrado?</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span>Contagem de <strong>instrumentais, compressas e agulhas</strong> está correta (ou não se aplica)?</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span>Amostras e/ou peças para <strong>histopatológico</strong> foram etiquetadas corretamente?</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span>Algum <strong>problema com equipamentos</strong> a ser relatado?</span>
+          </label>
+        </li>
+        <li class="subgroup-title">Preocupações da equipe para recuperação pós-operatória:</li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" />
+            <span class="checkmark"></span>
+            <span>Cirurgião, anestesista e enfermagem revisaram os <strong>principais aspectos para recuperação e manejo</strong> do paciente?</span>
+          </label>
+        </li>
+      </ul>
+      <div class="form-group full-width">
+        <label for="obs-signout">Observações / Intercorrências</label>
+        <textarea id="obs-signout" rows="3" placeholder="Registre qualquer intercorrência relevante..."></textarea>
+      </div>
+      <div class="sign-area">
+        <div class="form-group">
+          <label for="signout-resp">Responsável pelo Sign-Out</label>
+          <input type="text" id="signout-resp" placeholder="Nome / função" />
+        </div>
+        <div class="form-group">
+          <label for="signout-hora">Hora</label>
+          <input type="time" id="signout-hora" />
+        </div>
+      </div>
+    </section>
+
+    <div class="actions no-print">
+      <button id="btn-limpar" class="btn btn-secondary" type="button">Limpar Formulário</button>
+      <button id="btn-imprimir" class="btn btn-primary" type="button">🖨️ Imprimir / Salvar PDF</button>
+    </div>
+
+    <footer class="no-print">
+      <p>Baseado na <strong>Lista de Verificação de Segurança Cirúrgica da OMS</strong> (2009).
+        Adaptado para uso clínico institucional.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
