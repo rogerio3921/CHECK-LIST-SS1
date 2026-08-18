@@ -49,7 +49,7 @@
     label.textContent = pct + '%';
 
     if (pct === 100) {
-      bar.style.background = '#27a85a';
+      bar.style.background = 'var(--green-mid)';
     } else {
       bar.style.background = '';
     }
@@ -75,6 +75,7 @@
     // Reset progress bars
     document.querySelectorAll('.progress-bar-inner').forEach(function (bar) {
       bar.style.width = '0%';
+      bar.style.background = '';
     });
     document.querySelectorAll('.progress-label').forEach(function (lbl) {
       lbl.textContent = '0%';
